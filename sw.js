@@ -1,7 +1,7 @@
 /* Die App ohne Internet: alles beim Installieren holen, danach aus dem Vorrat zeigen.
    Eine neue Fassung wartet, bis der Spieler sie mit „Neu starten“ übernimmt oder die App schließt. */
 'use strict';
-const ORT = new URL('./', self.location.href).pathname, SPEICHER = 'kampfrunde ' + ORT + ' 65ec38a3dc';
+const ORT = new URL('./', self.location.href).pathname, SPEICHER = 'kampfrunde ' + ORT + ' 7d333efa81';
 const TEILE = ['./', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png', './icon-maske.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(SPEICHER).then(c => c.addAll(TEILE.map(u => new Request(u, { cache: 'reload' }))))));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(n => n.startsWith('kampfrunde ' + ORT + ' ') && n !== SPEICHER).map(n => caches.delete(n)))).then(() => self.clients.claim())));
