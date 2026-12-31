@@ -1,7 +1,7 @@
 /* Die App ohne Internet: alles beim Installieren holen, danach aus dem Vorrat zeigen.
    Eine neue Fassung wartet, bis der Spieler sie mit „Neu starten“ übernimmt oder die App schließt. */
 'use strict';
-const ORT = new URL('./', self.location.href).pathname, SPEICHER = 'kampfrunde ' + ORT + ' 91bc6b73d7';
+const ORT = new URL('./', self.location.href).pathname, SPEICHER = 'kampfrunde ' + ORT + ' 6b33812936';
 /* Die Regeldaten von DSA 5 (DATEN5) sind groß und nicht jeder braucht sie. Hierher kommen sie, sobald die Seite sie einmal geladen hat.
    MERK sagt der nächsten Fassung, ob sie die Daten gleich mitholen muss: 1 ja, 0 nein, ? ungewiss (Umstieg von einer Fassung,
    in der die Daten noch in der Seite steckten). Ungewiss zählt als ja, bis die Seite meldet, dass kein Held sie braucht. */
